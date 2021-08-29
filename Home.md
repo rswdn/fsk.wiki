@@ -11,3 +11,7 @@
 
  ## Installing from pip
  ``` pip install git+https://github.com/RyanSowden/ffsk ```
+  
+ ## Additional packages
+   ### sleeper-api-wrapper
+ 
