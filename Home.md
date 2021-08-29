@@ -10,4 +10,4 @@
 # Getting started<a name="installing"></a>
 
  ## Installing from pip
-> ``` pip install git+https://github.com/RyanSowden/ffsk ```
+ ``` pip install git+https://github.com/RyanSowden/ffsk ```
