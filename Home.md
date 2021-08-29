@@ -13,7 +13,11 @@
  ``` pip install git+https://github.com/RyanSowden/ffsk ```
 
 ## Installing the required packages
+
+Once installed, you need to install the packages that are required to be able to run the bot:
 ``` pip install -r requirements.txt ```
+
+
 
  
 
