@@ -9,9 +9,16 @@
 
 # Getting started<a name="installing"></a>
 
- ## Installing from pip
+## Installing from pip
  ``` pip install git+https://github.com/RyanSowden/ffsk ```
-  
- ## Additional packages
-   ### sleeper-api-wrapper
+
+## Installing the required packages
+``` pip install -r requirements.txt ```
+
+ 
+
+
+
+
+
  
