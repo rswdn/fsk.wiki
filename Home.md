@@ -1,16 +1,16 @@
-# Welcome to FFSK
+# Welcome to Watson Bot
 
-1. [What is FFSK?](#what)
-2. [Installing](#installing)
+1. [What is Watson?](#what)
+2. [Installing to server](#installing)
 
 
-# What is FFSK?<a name="what"></a>
- FFSK(Fantasy Football Sidekick) is a discord bot that displays data provide by the Sleeper API. Once installed it is an easy to use way of displaying stats from you league on discord.
+# What is Watson?<a name="what"></a>
+ Watson is the core for a discord bot that displays data provide by the Sleeper API. Once installed it is an easy to use way of displaying stats from you league on discord. Watson is a self-hosted bot, meaning you will need to set it up on your own server.
 
 # Getting started<a name="installing"></a>
 
 ## Installing from pip
- ``` pip install git+https://github.com/RyanSowden/ffsk ```
+ ``` pip install git+https://github.com/RyanSowden/Watson-Bot ```
 
 ## Installing the required packages
 
