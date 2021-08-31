@@ -1,7 +1,8 @@
 # Welcome to FSK
 
 1. [What is FSK](#what)
-2. [Installing to server](#installing)
+2. [Getting Started](#installing)
+3. [Further Installs](#further)
 
 
 # What is FSK?<a name="what"></a>
@@ -18,7 +19,7 @@ Once installed, you need to install the packages that are required to be able to
 
 ``` pip install -r requirements.txt ```
 
-## Further installs
+# Further installs<a name="further"></a>
 
 FSK uses Postgresql as the database engine, if you want to use your own engine feel free to modify the db_connect file.
 
