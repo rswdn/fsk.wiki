@@ -7,14 +7,21 @@
 3. [Further Installs](#further)
 4. [Setting Up](#setup)
 5. [Adding Tables](#addingtables)
-6. [Populating Player Table](#players)
-7. [Running the bot](#running)
+6. [Adding bot token](#token)
+7. [Populating Player Table](#players)
+8. [Running the bot](#running)
 
 
 # What is FSK?<a name="what"></a>
 FSK(Fantasy Sidekick) is the core for a discord bot that displays data provide by the Sleeper API. Once installed it is an easy to use way of displaying stats from you league on discord. FSK is a self-hosted bot, meaning you will need to maintain your own instance.
 
+FSK can be used under any Discord bot name you want, just simple add the bot token to the .env file and the bot will handle the rest.
+
 # Getting started<a name="installing"></a>
+
+This setup assumes you already have the bot & token setup on discord, if not please refer to this document on how to setup a bot
+
+[Discord bot setup](https://www.digitaltrends.com/gaming/how-to-make-a-discord-bot/)
 
 ## Installing from git
  ``` git clone https://github.com/RyanSowden/fsk ```
@@ -73,6 +80,16 @@ You then want to run the following commands:
 ``` python3 create_player_table.py ```
 
 After running each command you should receive a "Table successfully created" message, if not please make sure you followed the installation guide.
+
+# Adding bot token<a name="token"></a>
+
+To add the bot token, you first want to get your bot token off discord, you the want to enter the following command:
+
+``` vi .env ```
+
+From there you want to paste your bot token and put the following prefix before it:
+
+``` DISOCRD_TOEKN ```
 
 # Populating Player Table<a name="player">
 
