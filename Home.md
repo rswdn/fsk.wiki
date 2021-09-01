@@ -1,12 +1,12 @@
 # Welcome to FSK
 
-![](https://media.sproutsocial.com/uploads/2018/10/Fantasy-Sports.svg)
+![](https://cdn.pixabay.com/photo/2014/04/02/16/19/american-football-306935_960_720.png)
 
 1. [What is FSK](#what)
 2. [Getting Started](#installing)
 3. [Further Installs](#further)
 4. [Setting Up](#setup)
-5. [Adding Tables](#adding tables)
+5. [Adding Tables](#addingtables)
 6. [Populating Player Table](#players)
 7. [Running the bot](#running)
 
@@ -61,7 +61,7 @@ You can then save and close the file:
 
 You will need to also change the db_connect.py file inside the 'data' file.
 
-# Adding the tables<a name="adding tables"></a> 
+# Adding the tables<a name="addingtables"></a> 
 
 To setup the tables you will need to change into the 'data' directory:
 
