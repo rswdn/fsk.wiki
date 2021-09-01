@@ -1,5 +1,7 @@
 # Welcome to FSK
 
+![](https://d2gg9evh47fn9z.cloudfront.net/800px_COLOURBOX11648428.jpg)
+
 1. [What is FSK](#what)
 2. [Getting Started](#installing)
 3. [Further Installs](#further)
