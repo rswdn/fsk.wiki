@@ -1,6 +1,6 @@
 # Welcome to FSK
 
-![](https://d2gg9evh47fn9z.cloudfront.net/800px_COLOURBOX11648428.jpg)
+![](https://media.sproutsocial.com/uploads/2018/10/Fantasy-Sports.svg)
 
 1. [What is FSK](#what)
 2. [Getting Started](#installing)
