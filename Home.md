@@ -1,6 +1,6 @@
 # Welcome to FSK
 
-![](https://hdclipartall.com/images/football-clipart-black-and-white--360x324.bmp)
+![](https://media.sproutsocial.com/uploads/2018/10/Fantasy-Sports.svg)
 
 1. [What is FSK](#what)
 2. [Getting Started](#installing)
