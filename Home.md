@@ -6,7 +6,7 @@
 
 
 # What is FSK?<a name="what"></a>
-FSK(Fantasy Sidekick) is the core for a discord bot that displays data provide by the Sleeper API. Once installed it is an easy to use way of displaying stats from you league on discord. FSK is a self-hosted bot, meaning you will need to set it up on your own server.
+FSK(Fantasy Sidekick) is the core for a discord bot that displays data provide by the Sleeper API. Once installed it is an easy to use way of displaying stats from you league on discord. FSK is a self-hosted bot, meaning you will need to maintain your own instance.
 
 # Getting started<a name="installing"></a>
 
