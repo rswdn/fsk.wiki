@@ -49,11 +49,11 @@ You will then need to use a command line txt editor, this tutorial will be using
 
 You will then need to change the following 
 
-``` user - this is your PostgreSQL username. ```
-``` password - this is your PostgreSQL password. ```
-``` host - you should probably leave this if using a self hosted server, otherwise you will need to find the IP address of the server. ```
-``` port - this should be left alone as it is the default port for Postgres ```
-``` database - this is the database that you created, the fault is 'FSK'
+``` user - this is your PostgreSQL username. 
+ password - this is your PostgreSQL password.
+ host - you should probably leave this if using a self hosted server, otherwise you will need to find the IP address of the server. 
+ port - this should be left alone as it is the default port for Postgres 
+database - this is the database that you created, the fault is 'FSK' ```
 
 You can then save and close the file:
 ``` :wq ```
