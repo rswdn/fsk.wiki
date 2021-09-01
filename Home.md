@@ -1,6 +1,6 @@
 # Welcome to FSK
 
-![](https://cdn.pixabay.com/photo/2014/04/02/16/19/american-football-306935_960_720.png)
+![](https://hdclipartall.com/images/football-clipart-black-and-white--360x324.bmp)
 
 1. [What is FSK](#what)
 2. [Getting Started](#installing)
