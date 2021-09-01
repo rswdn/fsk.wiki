@@ -89,7 +89,7 @@ To add the bot token, you first want to get your bot token off discord, you the 
 
 From there you want to paste your bot token and put the following prefix before it:
 
-``` DISOCRD_TOEKN ```
+``` DISOCRD_TOKEN ```
 
 # Populating Player Table<a name="player">
 
